@@ -1,0 +1,6 @@
+name: test-backport
+description: harmless composite action to verify branch selection behavior
+runs:
+  using: "composite"
+  steps:
+    - run: echo "Composite action was loaded from this branch"
